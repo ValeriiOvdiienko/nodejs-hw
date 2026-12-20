@@ -1,0 +1,35 @@
+{
+  "name": "nodejs-hw",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ValeriiOvdiienko/-nodejs-hw.git"
+  },
+  "keywords": [],
+  "author": "Valerii Ovdiienko <vallerii2002@gmail.com>",
+  "bugs": {
+    "url": "https://github.com/ValeriiOvdiienko/-nodejs-hw/issues"
+  },
+  "homepage": "https://github.com/ValeriiOvdiienko/-nodejs-hw#readme",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.0",
+    "nodemon": "^3.1.14",
+    "pino-pretty": "^13.2.0"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "pino-http": "^11.0.0"
+  }
+}
